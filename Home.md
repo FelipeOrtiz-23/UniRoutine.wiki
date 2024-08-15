@@ -16,7 +16,5 @@ La aplicación se enfoca en proporcionar herramientas y funcionalidades que opti
 
 Este documento servirá como guía para el desarrollo de la aplicación, asegurando que se cumplan las necesidades y expectativas de los estudiantes, y proporcionará una base sólida para la implementación y evaluación de UniRoutine.
 
+{center}Este texto está centrado.{center}
 
-<div style="text-align: center;">
-  {{{1}}}
-</div>
