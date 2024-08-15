@@ -1,6 +1,6 @@
 # Modelo Conceptual de UniRoutine
 
-```plaintext
+plaintext
 +----------------+          +--------------+
 |    Usuario     |          |    Tarea     |
 +----------------+          +--------------+
