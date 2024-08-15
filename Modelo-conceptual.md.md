@@ -1,4 +1,3 @@
-# Modelo Conceptual de UniRoutine
 
 --- 
 
@@ -25,6 +24,9 @@ El modelo conceptual de UniRoutine describe las entidades principales y sus rela
 | **Usuario-Progreso** | Relaciona usuarios con el progreso de tareas. |
 | **Usuario-Calen.** | Relaciona usuarios con su calendario.           |
 
+---
+
+# Modelo Conceptual de UniRoutine
 
 ```plaintext
 +----------------+          +--------------+
