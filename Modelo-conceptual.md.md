@@ -6,8 +6,6 @@ El modelo conceptual de UniRoutine describe las entidades principales y sus rela
 
 ## Entidades Principales
 
-# Modelo Conceptual de UniRoutine
-
 | **Concepto**     | **Descripción**                                   |
 |------------------|---------------------------------------------------|
 | **Usuario**      | Representa a los usuarios de la app.             |
