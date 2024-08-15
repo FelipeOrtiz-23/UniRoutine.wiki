@@ -94,8 +94,8 @@ A continuación, se presenta un diagrama que ilustra las relaciones entre las en
 | Contraseña     |          | Fecha Venc.  |
 | Preferencias   |          | Prioridad    |
 +----------------+          | Categoría    |
-     |                     | Estado       |
-     |                     +--------------+
+     |                      | Estado       |
+     |                      +--------------+
      |                            |
      |                            | 1
      |                            |
@@ -114,7 +114,7 @@ A continuación, se presenta un diagrama que ilustra las relaciones entre las en
 | Fecha/Hora     |          | Descripción    |
 +----------------+          | Fecha/Hora     |
      |                      | Ubicación      |
-     |                     +----------------+
+     |                      +----------------+
      |                            |
      |                            |
      v                            v
