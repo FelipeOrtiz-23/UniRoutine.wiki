@@ -1,7 +1,6 @@
 -**Notas Adicionales**_
 
 
-
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -204,7 +203,8 @@ Vinni | vinni9@gmail.com | Asesor
 </body>
 
 </html>
-Integrantes	Correo	Rol
-Lorenzo Antonio Salas	[lasalas@ucentral.edu.co](mailto:lasalas@ucentral.edu.co)	Desarrollador
-Elsa Patero	[elsapatero@ucentral.edu.co](mailto:elsapatero@ucentral.edu.co)	Desarrollador
-Vinni	[vinni9@gmail.com](mailto:vinni9@gmail.com)	Asesor
+La información de esta wiki es de referencia y ha sido generada como ejemplo metodológico. Es susceptible de ser modificada y acomodada según el gusto del lector.
+
+Cordialmente,
+
+Felipe Ortiz
