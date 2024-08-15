@@ -127,7 +127,8 @@ A continuación, se presenta un diagrama que ilustra las relaciones entre las en
 | Fecha Registro |          +----------------+
 +----------------+
 
-----
+
+
 
 == Modelo Conceptual de UniRoutine ==
 
