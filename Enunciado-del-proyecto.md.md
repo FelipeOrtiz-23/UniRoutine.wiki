@@ -18,7 +18,7 @@ Visualización del Progreso: Gráficos y estadísticas sobre el avance en tareas
 Integraciones: Sincronización con calendarios externos como Google Calendar y Outlook, y opción para adjuntar notas y documentos.
 Requisitos Clave:
 
-Funcionales: Crear, editar, eliminar y buscar tareas, configurar y recibir recordatorios y notificaciones, visualizar y sincronizar calendarios.
+Funcionales: Crear, editar, eliminar y buscar tareas; configurar y recibir recordatorios y notificaciones; visualizar y sincronizar calendarios.
 No Funcionales: Rendimiento eficiente, alta seguridad y privacidad de datos, accesibilidad y compatibilidad con plataformas móviles.
 Cronograma del Proyecto:
 
