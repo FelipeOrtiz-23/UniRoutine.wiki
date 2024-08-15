@@ -97,13 +97,6 @@ A continuación, se presenta un diagrama que ilustra las relaciones entre las en
      |                      | Estado       |
      |                      +--------------+
      |                            |
-     |                            | 1
-     |                            |
-     |                            |
-     |                            |
-     |                            |
-     |                            |
-     |                            |
      |                            |
      v                            v
 +----------------+          +----------------+
