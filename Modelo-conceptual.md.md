@@ -113,7 +113,7 @@ A continuación, se presenta un diagrama que ilustra las relaciones entre las en
 | Tipo           |          | Título         |
 | Fecha/Hora     |          | Descripción    |
 +----------------+          | Fecha/Hora     |
-     |                     | Ubicación      |
+     |                      | Ubicación      |
      |                     +----------------+
      |                            |
      |                            |
