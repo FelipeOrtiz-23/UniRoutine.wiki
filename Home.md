@@ -1,15 +1,17 @@
-== Integrantes del Proyecto ==
+<html>
+<body>
+<!--StartFragment--><p>== Integrantes del Proyecto ==</p><p>{| class="wikitable"</p>
++ Información de Integrantes
+--
+! Nombre !! Correo !! Rol
+-
+Lorenzo Antonio Salas
+-
+Elsa Patero
+-
+Vinni
+}
 
-'''Lorenzo Antonio Salas'''
-
-'''Correo''': lasalas@ucentral.edu.co
-'''Rol''': Desarrollador
-'''Elsa Patero'''
-
-'''Correo''': elsapatero@ucentral.edu.co
-'''Rol''': Desarrollador
-'''Vinni'''
-
-'''Correo''': vinni9@gmail.com
-'''Rol''': Asesor
-== Notas ==
+<p>== Notas ==</p><!--EndFragment-->
+</body>
+</html>
