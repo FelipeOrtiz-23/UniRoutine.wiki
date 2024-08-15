@@ -26,7 +26,7 @@ El modelo conceptual de UniRoutine describe las entidades principales y sus rela
 
 ---
 
-# Modelo Conceptual de UniRoutine
+## Modelo Conceptual de UniRoutine
 
 ```plaintext
 +----------------+          +--------------+
