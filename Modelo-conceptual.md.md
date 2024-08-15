@@ -1,5 +1,42 @@
 # Modelo Conceptual de UniRoutine
 
+```plaintext
++----------------+          +--------------+
+|    Usuario     |          |    Tarea     |
++----------------+          +--------------+
+| ID Usuario     |<-------  | ID Tarea     |
+| Nombre         |          | Título       |
+| Correo         |          | Descripción  |
+| Contraseña     |          | Fecha Venc.  |
+| Preferencias   |          | Prioridad    |
++----------------+          | Categoría    |
+     |                      | Estado       |
+     |                      +--------------+
+     |                            |
+     |                            |
+     v                            v
++----------------+          +----------------+
+|  Recordatorio  |          |     Evento     |
++----------------+          +----------------+
+| ID Recordatorio|          | ID Evento      |
+| Tipo           |          | Título         |
+| Fecha/Hora     |          | Descripción    |
++----------------+          | Fecha/Hora     |
+     |                      | Ubicación      |
+     |                      +----------------+
+     |                            |
+     |                            |
+     v                            v
++----------------+          +----------------+
+|   Progreso     |          |   Calendario   |
++----------------+          +----------------+
+| ID Progreso    |          | ID Calendario  |
+| Tarea Asociada |          | Fecha          |
+| Porcentaje     |          | Tipo Evento    |
+| Fecha Registro |          +----------------+
++----------------+
+
+
 ## Descripción
 
 El modelo conceptual de UniRoutine describe las entidades principales y sus relaciones dentro de la aplicación. UniRoutine es una aplicación móvil para la planificación de rutinas de estudiantes universitarios, que incluye funciones para la gestión de tareas, eventos y recordatorios, así como la visualización del progreso.
