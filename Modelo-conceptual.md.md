@@ -129,20 +129,11 @@ A continuación, se presenta un diagrama que ilustra las relaciones entre las en
 
 ----
 
-# Modelo Conceptual de UniRoutine
 
-| **Concepto**       | **Descripción**                                               | **Observaciones**                                                                                  |
-|--------------------|---------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
-| **Usuario**        | Representa a los usuarios de la aplicación.                  | Cada usuario puede tener múltiples tareas, eventos y recordatorios.                               |
-| **Tarea**          | Representa las tareas a realizar por el usuario.             | Cada tarea tiene un título, descripción, fecha de vencimiento, prioridad, categoría y estado.     |
-| **Evento**         | Representa eventos programados en el calendario del usuario. | Los eventos pueden ser reuniones, exámenes u otros eventos importantes.                          |
-| **Recordatorio**   | Representa notificaciones asociadas a tareas y eventos.      | Los recordatorios pueden ser notificaciones push o correos electrónicos.                           |
-| **Progreso**       | Representa el avance en la realización de tareas.            | Cada registro de progreso está asociado a una tarea específica.                                   |
-| **Calendario**     | Representa el calendario integrado con tareas y eventos.     | Permite la visualización de todas las tareas y eventos programados para el usuario.              |
-| **Tarea-Recordatorio** | Relaciona las tareas con sus recordatorios.                  | Una tarea puede tener múltiples recordatorios.                                                    |
-| **Evento-Recordatorio** | Relaciona los eventos con sus recordatorios.                 | Un evento puede tener múltiples recordatorios.                                                    |
-| **Usuario-Tarea**  | Relaciona los usuarios con sus tareas.                        | Cada tarea pertenece a un usuario específico.                                                     |
-| **Usuario-Evento** | Relaciona los usuarios con sus eventos.                       | Cada evento pertenece a un usuario específico.                                                     |
-| **Usuario-Progreso** | Relaciona los usuarios con el progreso de sus tareas.         | El progreso está vinculado a las tareas de un usuario específico.                                 |
-| **Usuario-Calen.** | Relaciona los usuarios con su calendario.                     | Cada usuario tiene un calendario personalizado para mostrar sus tareas y eventos.                |
 
+Integrantes | Correo | Rol
+-- | -- | --
+Felipe Ortiz | hortizp5@ucentral.edu.co | Desarrollador
+Vinni | vinni9@gmail.com | Asesor
+
+----
