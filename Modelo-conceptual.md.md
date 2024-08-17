@@ -4,6 +4,7 @@
 ## Descripción
 
 El modelo conceptual de FocusFlow es una representación abstracta que define la estructura y las interacciones clave dentro de la aplicación. Este modelo proporciona una visión general de los componentes principales y sus relaciones, facilitando la comprensión de cómo la aplicación organiza y gestiona la información para cumplir con sus objetivos de planificación y productividad.
+
 --- 
 
 ## Entidades Principales
