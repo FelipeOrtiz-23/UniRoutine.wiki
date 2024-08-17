@@ -10,11 +10,11 @@ Vinni | vinni9@gmail.com | Asesor
 
 ----
 
-El propósito es definir los requisitos y especificaciones para el desarrollo de UniRoutine, una innovadora aplicación móvil diseñada especialmente para estudiantes universitarios en su último semestre. UniRoutine tiene como objetivo principal facilitar la gestión del tiempo, la planificación de tareas académicas y personales, y el logro de objetivos de manera eficaz.
+El propósito es definir los requisitos y especificaciones para el desarrollo de UniRoutine, una innovadora aplicación móvil diseñada para todos los usuarios. UniRoutine tiene como objetivo principal facilitar la gestión del tiempo, la planificación de tareas académicas y personales, y el logro de objetivos de manera eficaz.
 
 
-La aplicación se enfoca en proporcionar herramientas y funcionalidades que optimicen la organización y productividad de los usuarios, ayudándoles a equilibrar sus responsabilidades académicas y personales con mayor facilidad.
+La aplicación ofrecerá herramientas avanzadas para la planificación y seguimiento de actividades, optimizando así la productividad y el control de las tareas. UniRoutine está dirigida a una amplia gama de usuarios, con un enfoque especial en estudiantes, quienes podrán beneficiarse de sus funcionalidades para organizar su carga académica y equilibrar sus compromisos personales de manera efectiva.
 
-Este documento servirá como guía para el desarrollo de la aplicación, asegurando que se cumplan las necesidades y expectativas de los estudiantes, y proporcionará una base sólida para la implementación y evaluación de UniRoutine.
+Proporcionando una guía clara para asegurar que la aplicación cumpla con las necesidades y expectativas de sus usuarios. Asimismo, establecerá las bases para la implementación y evaluación del proyecto, garantizando que se alcancen los objetivos propuestos de manera satisfactoria.
 
 
