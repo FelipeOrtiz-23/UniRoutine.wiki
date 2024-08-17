@@ -52,13 +52,6 @@ Esta aplicación está pensada para facilitar la organización diaria y potencia
 - **Pruebas:** 4 semanas
 - **Despliegue:** 2 semanas
 
-
-- **Planificación:** 2 semanas
-- **Diseño:** 4 semanas
-- **Desarrollo:** 8 semanas
-- **Pruebas:** 4 semanas
-- **Despliegue:** 2 semanas
-
 ## Beneficios Clave
 
 - **Mejora de la Productividad:** Aumenta la eficiencia al proporcionar herramientas efectivas de gestión y seguimiento.
