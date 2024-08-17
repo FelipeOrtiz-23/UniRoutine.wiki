@@ -3,8 +3,7 @@
 
 ## Descripción
 
-El modelo conceptual de UniRoutine describe las entidades principales y sus relaciones dentro de la aplicación. UniRoutine es una aplicación móvil para la planificación de rutinas de estudiantes universitarios, que incluye funciones para la gestión de tareas, eventos y recordatorios, así como la visualización del progreso.
-
+El modelo conceptual de FocusFlow es una representación abstracta que define la estructura y las interacciones clave dentro de la aplicación. Este modelo proporciona una visión general de los componentes principales y sus relaciones, facilitando la comprensión de cómo la aplicación organiza y gestiona la información para cumplir con sus objetivos de planificación y productividad.
 --- 
 
 ## Entidades Principales
