@@ -1,4 +1,4 @@
-_**Proyecto de referencia UniRoutine**_
+_**Proyecto de referencia FocusFlow**_
 
 ----
 
@@ -10,6 +10,6 @@ Vinni | vinni9@gmail.com | Asesor
 
 ----
 
-UniRoutine es una innovadora aplicación móvil que promete transformar la forma en que los usuarios gestionan su tiempo y organizan sus tareas. Su misión principal es facilitar la planificación tanto de responsabilidades académicas como personales, ayudando a los usuarios a lograr sus objetivos de manera más efectiva.
+FocusFlow es una innovadora aplicación móvil que promete transformar la forma en que los usuarios gestionan su tiempo y organizan sus tareas. Su misión principal es facilitar la planificación tanto de responsabilidades académicas como personales, ayudando a los usuarios a lograr sus objetivos de manera más efectiva.
 
 
