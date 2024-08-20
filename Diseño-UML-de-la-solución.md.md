@@ -1,16 +1,14 @@
-# Historias de Usuario para FocusFlow
+<details>
+<summary>Haz clic aquí para ver más información</summary>
 
-| **ID** | **Título**                  | **Como**    | **Quiero**                               | **Para que**                                                        | **Criterios de Aceptación**                                                                                                               |
-|--------|-----------------------------|-------------|------------------------------------------|---------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|
-| HU-01  | Crear una tarea             | Estudiante  | Poder crear una tarea                    | Agregar cosas que necesito hacer y llevar un seguimiento            | - El usuario debe ingresar un título, una descripción, una fecha y hora de vencimiento, una prioridad, una categoría y un estado.<br>- La tarea debe ser guardada y visible. |
-| HU-02  | Editar una tarea            | Estudiante  | Poder editar una tarea existente         | Actualizar la información si los detalles cambian                   | - El usuario debe modificar el título, descripción, fecha, hora, prioridad, categoría y estado.<br>- Los cambios deben reflejarse en la interfaz y base de datos.               |
-| HU-03  | Eliminar una tarea          | Estudiante  | Poder eliminar una tarea                 | Deshacerme de las tareas que ya no necesito                         | - El usuario debe poder seleccionar y eliminar una tarea.<br>- La tarea debe ser removida de la interfaz y base de datos.                                           |
-| HU-04  | Crear un evento             | Estudiante  | Poder crear un evento                    | Programar y recordar eventos importantes                           | - El usuario debe ingresar un título, una descripción, una fecha, hora y ubicación.<br>- El evento debe ser guardado y visible en la interfaz.                                   |
-| HU-05  | Editar un evento            | Estudiante  | Poder editar un evento existente         | Ajustar los detalles si hay cambios en la programación               | - El usuario debe modificar el título, descripción, fecha, hora y ubicación.<br>- Los cambios deben reflejarse en la interfaz y base de datos.                               |
-| HU-06  | Eliminar un evento          | Estudiante  | Poder eliminar un evento                 | Remover eventos que ya no son relevantes                            | - El usuario debe seleccionar y eliminar un evento.<br>- El evento debe ser removido de la interfaz y base de datos.                                                              |
-| HU-07  | Configurar notificaciones   | Estudiante  | Recibir notificaciones personalizables    | Ser recordado de fechas límite y eventos importantes                 | - El usuario debe configurar notificaciones para tareas y eventos.<br>- Las notificaciones deben enviarse en los intervalos especificados.                                      |
-| HU-08  | Ver recordatorios           | Estudiante  | Ver una lista de mis recordatorios       | Asegurarme de que no se me pase ninguna fecha importante            | - El usuario debe acceder a una lista de recordatorios.<br>- La lista debe mostrar la información relevante de cada recordatorio.                                                |
-| HU-09  | Ver progreso de tareas      | Estudiante  | Visualizar mi progreso en las tareas     | Ver cuánto he avanzado y qué tareas están pendientes               | - El usuario debe ver gráficos y estadísticas sobre el progreso.<br>- El dashboard debe mostrar un resumen visual del avance.                                                   |
-| HU-10  | Sincronizar con calendarios externos | Estudiante  | Sincronizar mi aplicación con calendarios externos | Tener todos mis eventos y tareas en un solo lugar                   | - La aplicación debe sincronizar bidireccionalmente con calendarios externos.<br>- Los cambios deben reflejarse en ambos lados.                                                  |
-| HU-11  | Adjuntar notas y documentos | Estudiante  | Adjuntar notas y documentos a tareas y eventos | Tener toda la información relevante fácilmente accesible            | - El usuario debe adjuntar archivos y notas a tareas y eventos.<br>- Los archivos y notas deben ser visibles y accesibles desde la interfaz de usuario.                      |
+Aquí va el contenido adicional que quieres mostrar cuando el usuario haga clic en el título.
+
+- Puedes usar listas
+- Agregar imágenes
+- Incluir enlaces
+
+```python
+# Ejemplo de código
+def hola_mundo():
+    print("Hola, mundo!")
 
