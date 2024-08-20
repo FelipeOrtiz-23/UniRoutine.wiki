@@ -63,3 +63,8 @@ erDiagram
     Tarea ||--o{ Progreso : "tiene"
     Evento ||--o{ Calendario : "organizado en"
     Usuario ||--o{ Notificación : "recibe"
+
+git add MODEL_CONCEPTUAL.md
+git commit -m "Agregar modelo conceptual para FocusFlow"
+git push origin main
+
