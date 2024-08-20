@@ -1,4 +1,4 @@
-## Requisitos para UniRoutine
+## Requisitos para FocusFlow
 
 | Código  | Descripción                                                                                                           | Rol      | Usuario Funcional |
 |---------|-----------------------------------------------------------------------------------------------------------------------|----------|-------------------|
