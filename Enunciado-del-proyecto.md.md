@@ -1,4 +1,4 @@
-# FocusFlow: Aplicación de Planificación de Rutinas para Universitarios
+# FocusFlow: Aplicación de Planificación de Rutinas
 
 ## Descripción del Proyecto
 
