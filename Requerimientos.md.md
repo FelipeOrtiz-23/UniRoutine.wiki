@@ -14,8 +14,8 @@
 
 | Código | Descripción | Rol | Usuario Funcional |
 |--------|-------------|-----|-------------------|
-| RNF-01 | La aplicación debe ser accesible desde dispositivos móviles y de escritorio, y ser compatible con los principales sistemas operativos (iOS, Android, Windows, macOS). | @FelipeOrtiz | Estudiante |
-| RNF-02 | La interfaz de usuario debe ser intuitiva y fácil de usar, siguiendo principios de diseño de experiencia de usuario (UX). | @FelipeOrtiz | Estudiante |
+| RNF-01 | La aplicación debe ser accesible desde dispositivos móviles. | @FelipeOrtiz | Estudiante |
+| RNF-02 | La interfaz de usuario debe ser intuitiva y fácil de usar, siguiendo principios de diseño de experiencia de usuario. | @FelipeOrtiz | Estudiante |
 | RNF-03 | La aplicación debe garantizar la seguridad de los datos del usuario mediante cifrado y autenticación segura. | @FelipeOrtiz | Estudiante |
 | RNF-04 | La aplicación debe tener un tiempo de respuesta rápido, con tiempos de carga inferiores a 3 segundos para operaciones comunes. | @FelipeOrtiz | Estudiante |
 | RNF-05 | La aplicación debe ser escalable para manejar un aumento en el número de usuarios y datos sin degradar el rendimiento. | @FelipeOrtiz | Estudiante |
