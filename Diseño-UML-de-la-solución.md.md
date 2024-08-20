@@ -1,14 +1,18 @@
+# Mi Proyecto
+
+Este es un resumen de mi proyecto.
+
 <details>
-<summary>Haz clic aquí para ver más información</summary>
+<summary>Instrucciones de Instalación</summary>
 
-Aquí va el contenido adicional que quieres mostrar cuando el usuario haga clic en el título.
+Para instalar el proyecto, sigue estos pasos:
 
-- Puedes usar listas
-- Agregar imágenes
-- Incluir enlaces
+1. Clona el repositorio
+2. Instala las dependencias
+3. Ejecuta el proyecto
 
-```python
-# Ejemplo de código
-def hola_mundo():
-    print("Hola, mundo!")
-
+```bash
+git clone https://github.com/miusuario/miproyecto.git
+cd miproyecto
+pip install -r requirements.txt
+python main.py
