@@ -7,12 +7,11 @@ Este es un resumen de mi proyecto.
 
 Para instalar el proyecto, sigue estos pasos:
 
-1. Clona el repositorio
-2. Instala las dependencias
-3. Ejecuta el proyecto
+<details>
+<summary>Paso 1: Clona el repositorio</summary>
+
+Para clonar el repositorio, abre una terminal y ejecuta el siguiente comando:
 
 ```bash
 git clone https://github.com/miusuario/miproyecto.git
-cd miproyecto
-pip install -r requirements.txt
-python main.py
+
