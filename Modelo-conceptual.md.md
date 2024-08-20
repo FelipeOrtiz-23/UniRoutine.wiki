@@ -13,22 +13,19 @@ El modelo conceptual de FocusFlow es una representación abstracta que define la
 
 
 
+# Modelo Conceptual de FocusFlow
+
 ## Entidades Principales
 
-| **Concepto**     | **Descripción**                                   |
-|------------------|---------------------------------------------------|
-| **Usuario**      | Representa a los usuarios de la app.             |
-| **Tarea**        | Representa las tareas a realizar.                |
-| **Evento**       | Representa eventos programados.                  |
-| **Recordatorio** | Notificaciones asociadas a tareas y eventos.     |
-| **Progreso**     | Avance en la realización de tareas.              |
-| **Calendario**   | Calendario integrado con tareas y eventos.       |
-| **Tarea-Recordatorio** | Relaciona tareas con recordatorios.        |
-| **Evento-Recordatorio** | Relaciona eventos con recordatorios.     |
-| **Usuario-Tarea**| Relaciona usuarios con sus tareas.               |
-| **Usuario-Evento** | Relaciona usuarios con sus eventos.            |
-| **Usuario-Progreso** | Relaciona usuarios con el progreso de tareas. |
-| **Usuario-Calen.** | Relaciona usuarios con su calendario.           |
+| **Entidad**   | **Atributos Clave**                           | **Descripción**                                                   | **Relaciones**                                     |
+|---------------|-----------------------------------------------|-------------------------------------------------------------------|----------------------------------------------------|
+| **Usuario**   | `id_usuario`, `nombre`, `correo`, `contraseña`, `preferencias` | Representa a un usuario de la aplicación.                        | - `Tarea`: Relacionado a través de `id_usuario`   |
+| **Tarea**     | `id_tarea`, `titulo`, `descripcion`, `fecha_venc`, `prioridad`, `categoria`, `estado`, `id_usuario` | Representa una tarea que el usuario debe completar.               | - `Recordatorio`: Relacionado a través de `id_tarea` <br> - `Progreso`: Relacionado a través de `id_tarea` |
+| **Recordatorio** | `id_recordatorio`, `tipo`, `fecha_hora`, `id_tarea` | Notificación para recordar una tarea.                             | - `Tarea`: Relacionado a través de `id_tarea`     |
+| **Evento**    | `id_evento`, `titulo`, `descripcion`, `fecha_hora`, `ubicacion`, `id_calendario` | Representa un evento programado en un calendario.                 | - `Calendario`: Relacionado a través de `id_calendario` |
+| **Progreso**  | `id_progreso`, `id_tarea`, `porcentaje`, `fecha_registro` | Seguimiento del progreso de una tarea específica.                 | - `Tarea`: Relacionado a través de `id_tarea`     |
+| **Calendario**| `id_calendario`, `fecha`, `tipo_evento`      | Representa un calendario que puede contener varios eventos.       | - `Evento`: Relacionado a través de `id_calendario` |
+| **Notificación** | `id_notificacion`, `id_usuario`, `tipo`, `fecha_hora`, `mensaje` | Mensajes enviados al usuario para recordatorios y alertas.        | - `Usuario`: Relacionado a través de `id_usuario`  |
 
 ---
 
