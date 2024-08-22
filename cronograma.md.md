@@ -18,4 +18,4 @@
 | **5. Preparación para el Lanzamiento** | **Preparación del Material de Lanzamiento** | Crear material de marketing y documentación para usuarios. | Equipo de Marketing | 23/12/2024 | 29/12/2024 | 7 días |
 |                      | **Implementación de la Estrategia de Lanzamiento** | Configurar infraestructura y realizar prueba final. | Jefe de Proyecto | 30/12/2024 | 05/01/2025 | 7 días |
 | **6. Post-Lanzamiento** | **Monitoreo y Soporte** | Monitorear el rendimiento y proporcionar soporte. | Equipo de Soporte | 06/01/2025 | 12/01/2025 | 7 días |
-|                      | **Mantenimiento y Actualizaciones** | Realizar actualizaciones y correcciones. | Equipo de Desarrollo | Continuo | - | Continuo |
+|                      | **Mantenimiento y Actualizaciones** | Realizar actualizaciones y correcciones. | Equipo de Desarrollo | Continuo | Continuo| Continuo |
