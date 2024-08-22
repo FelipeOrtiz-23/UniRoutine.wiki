@@ -2,7 +2,7 @@
 
 1. [Enunciado Del Proyecto](enunciado-del-proyecto.md)
 2. [Modelo Conceptual](modelo-conceptual.md)
-
+3. [Cronograma](cronograma.md)
 ----
 
 #### Análisis
