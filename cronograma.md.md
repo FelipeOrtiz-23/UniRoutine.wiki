@@ -1,4 +1,4 @@
-# **FocusFlow Project Timeline**
+# **FocusFlow**
 
 | **Fase** | **Tarea** | **Descripción** | **Responsable** | **Fecha de Inicio** | **Fecha de Fin** | **Duración** |
 |----------|-----------|-----------------|-----------------|---------------------|------------------|--------------|
