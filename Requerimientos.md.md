@@ -21,14 +21,6 @@
 | RNF-05 | La aplicación debe ser escalable para manejar un aumento en el número de usuarios y datos sin degradar el rendimiento. | @FelipeOrtiz | Estudiante |
 | RNF-06 | La aplicación debe proporcionar soporte técnico y actualizaciones regulares para resolver problemas y mejorar la funcionalidad. | @FelipeOrtiz | Estudiante |
 
-## Requisitos Técnicos
-
-| Código | Descripción | Rol | Usuario Funcional |
-|--------|-------------|-----|-------------------|
-| RT-01  | La aplicación debe estar desarrollada utilizando tecnologías modernas y escalables, como frameworks React o Angular para el front-end y Node.js o Python para el back-end. | @FelipeOrtiz | Estudiante |
-| RT-02  | Debe utilizarse una base de datos relacional o no relacional adecuada (por ejemplo, PostgreSQL, MongoDB) para almacenar tareas, eventos y usuarios. | @FelipeOrtiz | Estudiante |
-| RT-03  | La aplicación debe ser capaz de integrarse con las API de Google Calendar y Outlook para la sincronización bidireccional. | @FelipeOrtiz | Estudiante |
-| RT-04  | Las notificaciones deben utilizar servicios de push notifications como Firebase Cloud Messaging (FCM) o similar. | @FelipeOrtiz | Estudiante |
 
 ## Requisitos de Implementación
 
