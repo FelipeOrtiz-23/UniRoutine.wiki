@@ -1,4 +1,10 @@
-# **FocusFlow**
+--- 
+
+## Cronograma
+
+El cronograma para el proyecto FocusFlow está estructurado en seis fases principales que cubren desde la planificación inicial hasta el lanzamiento y mantenimiento posterior de la aplicación.
+
+--- 
 
 | **Fase** | **Tarea** | **Descripción** | **Responsable** | **Fecha de Inicio** | **Fecha de Fin** | **Duración** |
 |----------|-----------|-----------------|-----------------|---------------------|------------------|--------------|
