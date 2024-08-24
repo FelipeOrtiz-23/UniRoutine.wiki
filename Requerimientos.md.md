@@ -1,5 +1,9 @@
 # Requisitos de FocusFlow
 
+Tareas: Las tareas en FocusFlow se centrarán en actividades que requieren una acción específica para ser completadas. Una tarea puede tener una fecha de vencimiento, pero no necesariamente un horario. Además, las tareas pueden tener subtareas y prioridades asignadas para ayudar en su gestión.
+
+Eventos: Los eventos estarán vinculados a un momento específico en el tiempo, generalmente con una fecha y hora fija. A diferencia de las tareas, los eventos son bloques de tiempo que se reservan en el calendario para actividades como reuniones, citas o cualquier otra actividad que ocurra en un momento particular.
+
 ## Requisitos Funcionales
 
 | Código | Descripción | Rol | Usuario Funcional |
