@@ -7,7 +7,7 @@ El modelo conceptual de FocusFlow es una representación abstracta que define la
 
 --- 
 
-![image](https://github.com/user-attachments/assets/7b16e4d1-ffa3-4fd6-8394-b9b62a6ab592)
+![image](https://github.com/user-attachments/assets/bda9f2c7-91a0-4f23-b8e0-8adfe8be81d9)
 
 ---
 
