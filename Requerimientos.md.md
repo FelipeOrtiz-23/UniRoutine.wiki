@@ -18,12 +18,12 @@ Eventos: Los eventos estarán vinculados a un momento específico en el tiempo, 
 
 | Código | Descripción | Rol | Usuario Funcional |
 |--------|-------------|-----|-------------------|
-| RNF-01 | La aplicación debe ser accesible desde dispositivos móviles. | @FelipeOrtiz | Estudiante |
-| RNF-02 | La interfaz de usuario debe ser intuitiva y fácil de usar, siguiendo principios de diseño de experiencia de usuario. | @FelipeOrtiz | Estudiante |
-| RNF-03 | La aplicación debe garantizar la seguridad de los datos del usuario mediante cifrado y autenticación segura. | @FelipeOrtiz | Estudiante |
-| RNF-04 | La aplicación debe tener un tiempo de respuesta rápido, con tiempos de carga inferiores a 3 segundos para operaciones comunes. | @FelipeOrtiz | Estudiante |
-| RNF-05 | La aplicación debe ser escalable para manejar un aumento en el número de usuarios y datos sin degradar el rendimiento. | @FelipeOrtiz | Estudiante |
-| RNF-06 | La aplicación debe proporcionar soporte técnico y actualizaciones regulares para resolver problemas y mejorar la funcionalidad. | @FelipeOrtiz | Estudiante |
+| [RNF-01](001.md) | La aplicación debe ser accesible desde dispositivos móviles. | @FelipeOrtiz | Estudiante |
+| [RNF-02](002.md) | La interfaz de usuario debe ser intuitiva y fácil de usar, siguiendo principios de diseño de experiencia de usuario. | @FelipeOrtiz | Estudiante |
+| [RNF-03](003.md) | La aplicación debe garantizar la seguridad de los datos del usuario mediante cifrado y autenticación segura. | @FelipeOrtiz | Estudiante |
+| [RNF-04](004.md) | La aplicación debe tener un tiempo de respuesta rápido, con tiempos de carga inferiores a 3 segundos para operaciones comunes. | @FelipeOrtiz | Estudiante |
+| [RNF-05](005.md) | La aplicación debe ser escalable para manejar un aumento en el número de usuarios y datos sin degradar el rendimiento. | @FelipeOrtiz | Estudiante |
+| [RNF-06](006.md) | La aplicación debe proporcionar soporte técnico y actualizaciones regulares para resolver problemas y mejorar la funcionalidad. | @FelipeOrtiz | Estudiante |
 
 
 ## Requisitos de Implementación
