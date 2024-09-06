@@ -30,6 +30,6 @@ Eventos: Los eventos estarán vinculados a un momento específico en el tiempo, 
 
 | Código | Descripción | Rol | Usuario Funcional |
 |--------|-------------|-----|-------------------|
-| RI-01  | La aplicación debe ser probada exhaustivamente en diferentes dispositivos y navegadores para garantizar compatibilidad y funcionalidad. | @FelipeOrtiz | Estudiante |
-| RI-02  | El sistema de control de versiones debe ser utilizado para el desarrollo del proyecto (por ejemplo, Git). | @FelipeOrtiz | Estudiante |
-| RI-03  | Debe realizarse una capacitación para los usuarios finales para asegurar que comprendan cómo utilizar todas las funcionalidades de la aplicación. | @FelipeOrtiz | Estudiante |
+| [RI-01](1.md)  | La aplicación debe ser probada exhaustivamente en diferentes dispositivos y navegadores para garantizar compatibilidad y funcionalidad. | @FelipeOrtiz | Estudiante |
+| [RI-02](2.md)  | El sistema de control de versiones debe ser utilizado para el desarrollo del proyecto (por ejemplo, Git). | @FelipeOrtiz | Estudiante |
+| [RI-03](3.md)  | Debe realizarse una capacitación para los usuarios finales para asegurar que comprendan cómo utilizar todas las funcionalidades de la aplicación. | @FelipeOrtiz | Estudiante |
