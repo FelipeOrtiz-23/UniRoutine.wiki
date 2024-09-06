@@ -9,10 +9,10 @@ Eventos: Los eventos estarán vinculados a un momento específico en el tiempo, 
 | Código | Descripción | Rol | Usuario Funcional |
 |--------|-------------|-----|-------------------|
 | [RQ-01](01.md) | Los usuarios deben poder crear, editar y eliminar tareas y eventos. Las tareas deben incluir título, descripción, fecha y hora. Los eventos deben incluir título, descripción, fecha y hora. | @FelipeOrtiz | Estudiante |
-| RQ-02  | Los usuarios deben recibir notificaciones para recordar fechas límite y eventos importantes. Las notificaciones deben ser personalizables por el usuario. | @FelipeOrtiz | Estudiante |
-| RQ-03  | La aplicación debe permitir la visualización del progreso de tareas y eventos mediante gráficos y estadísticas. Los usuarios deben poder ver un resumen de su progreso en un dashboard. | @FelipeOrtiz | Estudiante |
-| RQ-04  | Los usuarios deben poder sincronizar la aplicación con calendarios externos (Google Calendar, Outlook). La sincronización debe ser bidireccional. | @FelipeOrtiz | Estudiante |
-| RQ-05  | Los usuarios deben poder adjuntar notas y documentos a tareas y eventos. Los archivos deben poder visualizarse desde la aplicación. | @FelipeOrtiz | Estudiante |
+| [RQ-02](02.md)  | Los usuarios deben recibir notificaciones para recordar fechas límite y eventos importantes. Las notificaciones deben ser personalizables por el usuario. | @FelipeOrtiz | Estudiante |
+| [RQ-03](03.md) | La aplicación debe permitir la visualización del progreso de tareas y eventos mediante gráficos y estadísticas. Los usuarios deben poder ver un resumen de su progreso en un dashboard. | @FelipeOrtiz | Estudiante |
+| [RQ-04](04.md)  | Los usuarios deben poder sincronizar la aplicación con calendarios externos (Google Calendar, Outlook). La sincronización debe ser bidireccional. | @FelipeOrtiz | Estudiante |
+| [RQ-05](05.md)  | Los usuarios deben poder adjuntar notas y documentos a tareas y eventos. Los archivos deben poder visualizarse desde la aplicación. | @FelipeOrtiz | Estudiante |
 
 ## Requisitos No Funcionales
 
