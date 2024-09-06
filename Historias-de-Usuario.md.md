@@ -1,6 +1,6 @@
 # Historias de Usuario para FocusFlow
 
-| **ID** | **Título**                  | **Como**    | **Quiero**                               | **Para que**                                                        | **Criterios de Aceptación**                                                                                                               |
+| **ID** | **Título**                  | **Como**    | Descripcion                                                                                 |
 |--------|-----------------------------|-------------|------------------------------------------|---------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|
 | [HU-01](Crearunatarea.md)  | **Crear Una Tarea**             | Estudiante  | Poder crear una tarea                    | Agregar cosas que necesito hacer y llevar un seguimiento            | - El usuario debe ingresar un título, una descripción, una fecha y hora de vencimiento, una prioridad, una categoría y un estado.<br>- La tarea debe ser guardada y visible. |
 | [HU-02](Editarunatarea.md)  | **Editar Una Tarea**            | Estudiante  | Poder editar una tarea existente         | Actualizar la información si los detalles cambian                   | - El usuario debe modificar el título, descripción, fecha, hora, prioridad, categoría y estado.<br>- Los cambios deben reflejarse en la interfaz y base de datos.               |
