@@ -1,6 +1,5 @@
 # App de Planificación de Rutinas
 
-
 ## Descripción del Proyecto
 
 FocusFlow es una aplicación móvil revolucionaria diseñada para ayudar a todas las personas a gestionar su tiempo de manera más eficiente. Con FocusFlow, puedes planificar tus tareas académicas, personales y profesionales con facilidad, logrando un equilibrio perfecto entre todas tus responsabilidades.
