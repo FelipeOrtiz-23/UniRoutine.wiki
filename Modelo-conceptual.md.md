@@ -11,10 +11,6 @@ El modelo conceptual de FocusFlow es una representación abstracta que define la
 
 ---
 
-
-
-# Modelo Conceptual de FocusFlow
-
 ## Entidades Principales
 
 | **Entidad**   | **Atributos Clave**                           | **Descripción**                                                   | **Relaciones**                                     |
