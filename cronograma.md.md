@@ -4,7 +4,8 @@
 
 El cronograma para el proyecto FocusFlow está estructurado en seis fases principales que cubren desde la planificación inicial hasta el lanzamiento y mantenimiento posterior de la aplicación.
 
-Link Trello
+## Link Trello
+
 https://trello.com/invite/b/66bcbb46941f081db8e78280/ATTI5291ce50a3371d94bd048c21f0ebb9a74A69EE9C/focusflow
 --- 
 
