@@ -12,8 +12,5 @@
 
 ----
 
-#### Diseño UML De La Solución
-
-1. [Diseño UML de la solución](Diseño-UML-de-la-solución.md)
 
 ----
