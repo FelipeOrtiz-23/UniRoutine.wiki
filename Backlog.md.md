@@ -17,4 +17,5 @@
 | [HU-11](Adjuntar.md)  | **Adjuntar Notas y Documentos**           |
 
 
+![image](https://github.com/user-attachments/assets/c02f9ced-bf76-4769-be84-b0e16e8e1059)
 
