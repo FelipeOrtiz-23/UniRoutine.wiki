@@ -2,7 +2,7 @@
 
 # Historias de Usuario para FocusFlow
 
-| **ID** | **Título**                              |                     |
+| **ID** | **Título**                              |   Complejidad                  |
 |--------|-----------------------------------------|--------------------- 
 | [HU-01](Crearunatarea.md)  | **Crear Una Tarea**                       |
 | [HU-02](Editarunatarea.md)  | **Editar Una Tarea**                      |
