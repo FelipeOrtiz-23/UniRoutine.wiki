@@ -1,5 +1,7 @@
 # Backlog para FocusFlow
 
+![image](https://github.com/user-attachments/assets/c02f9ced-bf76-4769-be84-b0e16e8e1059)
+
 # Historias de Usuario para FocusFlow
 
 | **ID** | **Título**  |   Complejidad   |  Sprint1 | Sprint2 |  Sprint3 |  
@@ -17,5 +19,5 @@
 | [HU-11](Adjuntar.md)  | **Adjuntar Notas y Documentos**           |
 
 
-![image](https://github.com/user-attachments/assets/c02f9ced-bf76-4769-be84-b0e16e8e1059)
+
 
