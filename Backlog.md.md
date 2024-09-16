@@ -17,7 +17,7 @@
 | [HU-09](Verprogresodetareas.md)  | Ver Progreso De Tareas  | XS | 2 |   |   | X |
 | [HU-10](Sincronizar.md)  | Sincronizar Con Calendarios Externos | XS | 2 |   |   | X |
 | [HU-11](Adjuntar.md)  | **Adjuntar Notas y Documentos**  | XS | 2 |   |   | X |
-
+| **Total** |  |  | **40** |  |  |  |
 
 
 
