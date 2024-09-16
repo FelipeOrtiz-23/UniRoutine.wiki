@@ -5,6 +5,7 @@ _**Proyecto de referencia FocusFlow**_
 Integrantes | Correo | Rol
 -- | -- | --
 Felipe Ortiz | hortizp5@ucentral.edu.co | Desarrollador
+Juan Pablo Quiroz | jquirozp@ucentral.edu.co | Desarrollador
 Vinni | vinni9@gmail.com | Asesor
 
 ----
