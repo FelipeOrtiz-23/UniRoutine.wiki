@@ -6,7 +6,7 @@
 
 | **ID** | **Título**  |   Complejidad   |  Sprint1 | Sprint2 |  Sprint3 |  
 |--------|-------------|-------------| -------------|-------------|-------------|
-| ***[HU-01](Crearunatarea.md)***  | ***Crear Una Tarea***                       |
+| ***[HU-01](Crearunatarea.md)***  | ***Crear Una Tarea***                       |L|8|X|||
 | [HU-02](Editarunatarea.md)  | Editar Una Tarea                      |
 | [HU-03](Eliminarunatarea.md)  | Eliminar Una Tarea                    |
 | [HU-04](Crearunevento.md)  | Crear Un Evento                       |
