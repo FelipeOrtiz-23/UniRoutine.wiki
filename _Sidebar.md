@@ -16,6 +16,8 @@
 
 1. [Backlog](Backlog.md)
 2. [Sprint1](Sprint1.md)
+3. [Sprint2](Sprint2.md)
+4. [Sprint3](Sprint3.md)
 
 ----
 
