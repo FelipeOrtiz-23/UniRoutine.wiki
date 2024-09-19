@@ -4,5 +4,5 @@
 |--------|-------------|------------|------------|---------|---------|
 | [HU-01](Crearunatarea.md)  | Crear Una Tarea  | X |   |
 | [HU-02](Editarunatarea.md)  | Editar Una Tarea         | X |   |
-| **Total** |  |  |  |
+
 
