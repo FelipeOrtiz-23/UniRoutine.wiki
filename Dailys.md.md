@@ -8,17 +8,7 @@ Primer Commit - Creado por Felipe Ortiz
 
 
 
-Segundo Commit - Creado por Felipe Ortiz 
-| **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
-|-------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
-| - Completada la funcionalidad de recordatorios avanzados, asegurando que los usuarios puedan configurar recordatorios para tareas y eventos futuros. | - Mejorando el diseño del front-end para que sea más intuitivo, asegurando accesibilidad de gráficas y botón de exportación. | - Optimizar el rendimiento de las gráficas para una carga rápida con alto volumen de tareas y eventos. |
-| - Integradas las gráficas para mostrar visualmente las prioridades de las tareas y eventos en el tablero de usuario. | - Realizando pruebas funcionales para asegurar que los recordatorios, gráficas y exportación funcionen correctamente. | - Iniciar la implementación de la funcionalidad de actualización automática de las tareas en tiempo real en el front-end. |
-| - Finalizada la implementación del botón de exportación a formato .ics. |                                                               |                                                             |"
-
-
-
-
-Tercer Commit - Creado por Juan Quiroz
+Segundo Commit - Creado por Juan Quiroz
 
 | **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
 |-------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
@@ -26,4 +16,12 @@ Tercer Commit - Creado por Juan Quiroz
 | - Integradas bibliotecas clave: Spring Web, Lombok, MySQL y JPA. | - Generando entidades que modelan los datos de la aplicación. | - Mejorar la funcionalidad básica de CRUD para la gestión de tareas y rutinas. |
 | - Establecida la conexión con la base de datos MySQL para interactuar con los datos. |                                                               |                                                             |"
 
+
+
+Tercer Commit - Creado por Felipe Ortiz 
+| **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
+|-------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
+| - Completada la funcionalidad de recordatorios avanzados, asegurando que los usuarios puedan configurar recordatorios para tareas y eventos futuros. | - Mejorando el diseño del front-end para que sea más intuitivo, asegurando accesibilidad de gráficas y botón de exportación. | - Optimizar el rendimiento de las gráficas para una carga rápida con alto volumen de tareas y eventos. |
+| - Integradas las gráficas para mostrar visualmente las prioridades de las tareas y eventos en el tablero de usuario. | - Realizando pruebas funcionales para asegurar que los recordatorios, gráficas y exportación funcionen correctamente. | - Iniciar la implementación de la funcionalidad de actualización automática de las tareas en tiempo real en el front-end. |
+| - Finalizada la implementación del botón de exportación a formato .ics. |                                                               |                                                             |"
 
