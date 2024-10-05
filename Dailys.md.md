@@ -1,4 +1,4 @@
-Primer Commit
+Primer Commit - Creado por Felipe Ortiz 
 | **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
 |-------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
 | - Completada la validación de la primera historia de usuario relacionada con la funcionalidad 'baked' en el backend.  | - Integrando las validaciones en el front-end para alinearlas con el backend. | - Realizar pruebas exhaustivas para asegurar el funcionamiento de front-end y backend. |
@@ -8,7 +8,7 @@ Primer Commit
 
 
 
-Segundo Commit
+Segundo Commit - Creado por Felipe Ortiz 
 | **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
 |-------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
 | - Completada la funcionalidad de recordatorios avanzados, asegurando que los usuarios puedan configurar recordatorios para tareas y eventos futuros. | - Mejorando el diseño del front-end para que sea más intuitivo, asegurando accesibilidad de gráficas y botón de exportación. | - Optimizar el rendimiento de las gráficas para una carga rápida con alto volumen de tareas y eventos. |
@@ -16,7 +16,9 @@ Segundo Commit
 | - Finalizada la implementación del botón de exportación a formato .ics. |                                                               |                                                             |"
 
 
-Tercer Commit
+
+
+Tercer Commit - Creado por Juan Quiroz
 
 | **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
 |-------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
