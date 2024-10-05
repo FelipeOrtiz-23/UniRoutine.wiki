@@ -5,6 +5,7 @@
 1. [Enunciado Del Proyecto](enunciado-del-proyecto.md)
 2. [Modelo Conceptual](modelo-conceptual.md)
 3. [Cronograma](cronograma.md)
+
 ----
 
 #### Análisis
@@ -13,6 +14,7 @@
 2. [Historias de Usuario](Historias-de-Usuario.md)
 
 ----
+#### Gestión de Proyectos
 
 1. [Backlog](Backlog.md)
 2. [Sprint1](Sprint1.md)
@@ -21,7 +23,8 @@
 
 ----
 
-#### Dailys
+#### Actualizaciones Diarias
 
 1. [Dailys](Dailys.md)
 
+----
