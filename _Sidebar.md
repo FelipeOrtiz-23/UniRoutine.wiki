@@ -21,4 +21,7 @@
 
 ----
 
+#### Dailys
+
+1. [Dailys](Dailys.md)
 
