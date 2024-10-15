@@ -4,5 +4,5 @@
 |--------|-------------|------------|------------|
 | [HU-03](Eliminarunatarea.md)  | Eliminar Una Tarea  | 2 | @FelipeOrtiz  |
 | [HU-04](Crearunevento.md)  | Crear Un Evento | 2 | @FelipeOrtiz  |
-| [HU-07](Configurarnotificaciones.md)  | Configurar Notificaciones | 2  | @JuanQuiroz  |
+| [HU-07](VerprogresodeEvento.md)  | Ver Progreso De Eventos | 2  | @JuanQuiroz  |
 | [HU-08](recordatorios.md)  | Ver Recordatorios | 2  | @JuanQuiroz  |
