@@ -13,8 +13,7 @@
 | [HU-08](recordatorios.md)  | Ver Recordatorios        | XS | 2 |   | X |   |
 | [HU-09](Verprogresodetareas.md)  | Ver Progreso De Tareas  | XS | 2 |   |   | X |
 | [HU-10](Sincronizar.md)  | Prioridad de Tareas y Eventos | XS | 2 |   |   | X |
-| [HU-11](Adjuntar.md)  | Adjuntar Notas  | XS | 2 |   |   | X |
-| **Total** |  |  | **40** |  |  |  |
+| **Total** |  |  | **38** |  |  |  |
 
 
 
