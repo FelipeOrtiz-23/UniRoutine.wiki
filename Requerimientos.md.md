@@ -12,7 +12,7 @@ Eventos: Los eventos estarán vinculados a un momento específico en el tiempo, 
 | [RF-02](02.md)  | Los usuarios deben recibir notificaciones para recordar fechas límite y eventos importantes. Las notificaciones deben ser personalizables por el usuario. | @FelipeOrtiz | Estudiante |
 | [RF-03](03.md) | La aplicación debe permitir la visualización del progreso de tareas y eventos mediante gráficos y estadísticas. Los usuarios deben poder ver un resumen de su progreso en un dashboard. | @FelipeOrtiz | Estudiante |
 | [RF-04](04.md)  | Los usuarios deben poder sincronizar la aplicación con calendarios externos (Google Calendar, Outlook). La sincronización debe ser bidireccional. | @FelipeOrtiz | Estudiante |
-| [RF-05](05.md)  | Los usuarios deben poder adjuntar notas y documentos a tareas y eventos. Los archivos deben poder visualizarse desde la aplicación. | @FelipeOrtiz | Estudiante |
+
 
 ## Requisitos No Funcionales
 
