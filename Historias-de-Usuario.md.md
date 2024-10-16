@@ -12,7 +12,7 @@
 | [HU-08](recordatorios.md)  | **Ver Recordatorios**           | Usuario     | Como usuario, necesito la capacidad de ver una lista de mis recordatorios para asegurarme de que no se me pase ninguna fecha importante. Debo acceder a una lista de recordatorios que muestre la información relevante de cada uno. |
 | [HU-09](Verprogresodetareas.md)  | **Ver Progreso De Tareas**      | Usuario     | Como usuario, necesito la capacidad de visualizar mi progreso en las tareas para ver cuánto he avanzado y qué tareas están pendientes. Debo ver gráficos y estadísticas sobre el progreso, con un dashboard que muestre un resumen visual del avance. |
 | [HU-10](Sincronizar.md)  | **Prioridad de Tareas y Eventos** | Usuario     | Como usuario, necesito la capacidad de establecer prioridades para mis tareas y eventos dentro de la aplicación, de modo que pueda gestionar mejor mi tiempo y concentrarme en las actividades más importantes. La funcionalidad debe permitir asignar niveles de prioridad y visualizar las tareas y eventos organizados por orden de importancia. |
-| [HU-11](Adjuntar.md)  | **Adjuntar Notas** | Usuario     | Como usuario, necesito la capacidad de adjuntar notas a tareas y eventos para mantener toda la información relevante accesible. Debo poder adjuntar archivos y notas a tareas y eventos, los cuales deben ser visibles y accesibles desde la interfaz de usuario. |
+
 
 
 
