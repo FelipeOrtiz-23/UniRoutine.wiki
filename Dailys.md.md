@@ -25,3 +25,14 @@ Tercer Commit - Creado por Felipe Ortiz
 | - Integradas las gráficas para mostrar visualmente las prioridades de las tareas y eventos en el tablero de usuario. | - Realizando pruebas funcionales para asegurar que los recordatorios, gráficas y exportación funcionen correctamente. | - Iniciar la implementación de la funcionalidad de actualización automática de las tareas en tiempo real en el front-end. |
 | - Finalizada la implementación del botón de exportación a formato .ics. |                                                               |                                                             |"
 
+
+
+# Cuarto Commit - Creado por Juan Pablo Quiroz
+
+| **Lo que he hecho** | **Lo que estoy haciendo** | **Lo que planeo hacer** |
+|--------------------|--------------------------|-------------------------|
+| - Finalizadas todas las funcionalidades del backend, incluyendo la conexión a la base de datos, asegurando que los controladores, repositorios, servicios y entidades estén funcionando correctamente. | - Ajustando la subida del proyecto backend a la plataforma Render. | - Establecer la conexión entre la base de datos y el backend una vez que el proyecto esté desplegado en Render. |
+| - Implementada la arquitectura de capas, integrando correctamente los servicios y repositorios. | - Realizando pruebas de integración para validar la funcionalidad completa del sistema backend con la base de datos. | - Verificar la correcta integración del backend con la base de datos en Render y realizar pruebas finales. |
+| - Configurada la base de datos local para pruebas funcionales. | | |
+
+
