@@ -1,4 +1,4 @@
-Primer Commit - Creado por Felipe Ortiz 
+Primer Commit - Creado por Felipe Ortiz (Oct 2, 2024, 7:59 PM)
 | **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
 |-------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
 | - Completada la validación de la primera historia de usuario relacionada con la funcionalidad 'baked' en el backend.  | - Integrando las validaciones en el front-end para alinearlas con el backend. | - Realizar pruebas exhaustivas para asegurar el funcionamiento de front-end y backend. |
