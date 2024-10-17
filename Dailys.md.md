@@ -1,4 +1,4 @@
-Primer Commit - Creado por Felipe Ortiz (Oct 2, 2024, 7:59 PM)
+Primer Commit - Creado por Felipe Ortiz (Sep 25, 2024, 7:59 PM)
 | **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
 |-------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
 | - Completada la validación de la primera historia de usuario relacionada con la funcionalidad 'baked' en el backend.  | - Integrando las validaciones en el front-end para alinearlas con el backend. | - Realizar pruebas exhaustivas para asegurar el funcionamiento de front-end y backend. |
@@ -8,7 +8,7 @@ Primer Commit - Creado por Felipe Ortiz (Oct 2, 2024, 7:59 PM)
 
 
 
-Segundo Commit - Creado por Juan Quiroz
+Segundo Commit - Creado por Juan Quiroz (Oct 2, 2024, 5:35 PM)
 
 | **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
 |-------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
@@ -18,7 +18,7 @@ Segundo Commit - Creado por Juan Quiroz
 
 
 
-Tercer Commit - Creado por Felipe Ortiz 
+Tercer Commit - Creado por Felipe Ortiz (Oct 9, 2024, 11:30 AM)
 | **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
 |-------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
 | - Completada la funcionalidad de recordatorios avanzados, asegurando que los usuarios puedan configurar recordatorios para tareas y eventos futuros. | - Mejorando el diseño del front-end para que sea más intuitivo, asegurando accesibilidad de gráficas y botón de exportación. | - Optimizar el rendimiento de las gráficas para una carga rápida con alto volumen de tareas y eventos. |
@@ -27,7 +27,7 @@ Tercer Commit - Creado por Felipe Ortiz
 
 
 
-# Cuarto Commit - Creado por Juan Pablo Quiroz
+Cuarto Commit - Creado por Juan Pablo Quiroz (Oct 16, 2024, 9:15 AM)
 
 | **Lo que he hecho** | **Lo que estoy haciendo** | **Lo que planeo hacer** |
 |--------------------|--------------------------|-------------------------|
