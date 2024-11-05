@@ -26,5 +26,6 @@
 #### Actualizaciones Diarias
 
 1. [Dailys](Dailys.md)
+1. [Diagrama De Despliegues](Despliegues.md)
 
 ----
