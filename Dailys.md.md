@@ -31,10 +31,11 @@
 
 **Cuarto Daily - (Oct 16, 2024, 9:15 AM)**
 
-| **Lo que he hecho** | **Lo que estoy haciendo** | **Lo que planeo hacer** |
-|--------------------|--------------------------|-------------------------|
-| - Finalizadas todas las funcionalidades del backend, incluyendo la conexión a la base de datos, asegurando que los controladores, repositorios, servicios y entidades estén funcionando correctamente. | - Ajustando la subida del proyecto backend a la plataforma Render. | - Establecer la conexión entre la base de datos y el backend una vez que el proyecto esté desplegado en Render. |
-| - Implementada la arquitectura de capas, integrando correctamente los servicios y repositorios. | - Realizando pruebas de integración para validar la funcionalidad completa del sistema backend con la base de datos. | - Verificar la correcta integración del backend con la base de datos en Render y realizar pruebas finales. |
-| - Configurada la base de datos local para pruebas funcionales. | | |
+| **Desarrollador (Fecha)**           | **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
+|-------------------------------------|-------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
+| Juan Quiroz (Oct 16, 2024, 9:15 AM) | - Finalizadas todas las funcionalidades del backend, incluyendo la conexión a la base de datos, asegurando que los controladores, repositorios, servicios y entidades estén funcionando correctamente. | - Ajustando la subida del proyecto backend a la plataforma Render. | - Establecer la conexión entre la base de datos y el backend una vez que el proyecto esté desplegado en Render. |
+| Felipe Ortiz (Oct 16, 2024, 9:15 AM)                                    | - Implementada la arquitectura de capas, integrando correctamente los servicios y repositorios. | - Realizando pruebas de integración para validar la funcionalidad completa del sistema backend con la base de datos. | - Verificar la correcta integración del backend con la base de datos en Render y realizar pruebas finales. |
+| Juan Quiroz (Oct 16, 2024, 9:15 AM)                                    | - Configurada la base de datos local para pruebas funcionales. |                                                               |                                                             |
+
 
 
