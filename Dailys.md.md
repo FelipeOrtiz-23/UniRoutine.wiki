@@ -46,5 +46,11 @@
 | Felipe Ortiz (Oct 23, 2024, 10:00 AM)                                    | - Implementadas las historias de usuario en el front-end, asegurando que todas las funcionalidades están listas y alineadas con los requisitos definidos. | - Iniciando el consumo de los endpoints en el front-end mediante los enlaces configurados en Render para obtener datos en tiempo real. | - Completar la integración del consumo de los endpoints en el front-end y realizar pruebas completas de cada flujo de usuario. |
 
 
+**Sexto Daily - (Oct 30, 2024, 15:00 AM)**
+
+| **Desarrollador (Fecha)**           | **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
+|-------------------------------------|-------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
+| Felipe Ortiz (Oct 30, 2024, 15:00 AM) | - Ajustada la conexión de la base de datos MySQL en el entorno local y en Render para la persistencia de datos en el backend desplegado. | - Realizando pruebas en Postman para validar cada endpoint y la respuesta del sistema en escenarios de alta carga. | - Completar pruebas de integración final entre el backend y front-end en Render, asegurando la comunicación fluida entre ambos. |
+|  Juan Quiroz (Oct 30, 2024, 15:00 AM)                                   | - Integradas las funcionalidades del front-end para las historias de usuario, ahora consumiendo los endpoints a través de enlaces configurados en Render. | - Verificando la precisión de los datos mostrados en el front-end y la funcionalidad del botón de exportación en pruebas de usuario. | - Realizar ajustes finales en el front-end para asegurar la carga rápida de gráficos y la usabilidad en la interfaz de usuario. |
 
 
