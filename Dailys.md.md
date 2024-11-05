@@ -21,11 +21,12 @@
 
 **Tercer Daily - (Oct 9, 2024, 11:30 AM)**
 
-| **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
-|-------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
-| - Completada la funcionalidad de recordatorios avanzados, asegurando que los usuarios puedan configurar recordatorios para tareas y eventos futuros. | - Mejorando el diseño del front-end para que sea más intuitivo, asegurando accesibilidad de gráficas y botón de exportación. | - Optimizar el rendimiento de las gráficas para una carga rápida con alto volumen de tareas y eventos. |
-| - Integradas las gráficas para mostrar visualmente las prioridades de las tareas y eventos en el tablero de usuario. | - Realizando pruebas funcionales para asegurar que los recordatorios, gráficas y exportación funcionen correctamente. | - Iniciar la implementación de la funcionalidad de actualización automática de las tareas en tiempo real en el front-end. |
-| - Finalizada la implementación del botón de exportación a formato .ics. |                                                               |                                                             |"
+| **Desarrollador (Fecha)**           | **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
+|-------------------------------------|-------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
+| Felipe Ortiz (Oct 9, 2024, 11:30 AM) | - Completada la funcionalidad de recordatorios avanzados, asegurando que los usuarios puedan configurar recordatorios para tareas y eventos futuros. | - Mejorando el diseño del front-end para que sea más intuitivo, asegurando accesibilidad de gráficas y botón de exportación. | - Optimizar el rendimiento de las gráficas para una carga rápida con alto volumen de tareas y eventos. |
+| Juan Quiroz (Oct 9, 2024, 11:30 AM)                                   | - Integradas las gráficas para mostrar visualmente las prioridades de las tareas y eventos en el tablero de usuario. | - Realizando pruebas funcionales para asegurar que los recordatorios, gráficas y exportación funcionen correctamente. | - Iniciar la implementación de la funcionalidad de actualización automática de las tareas en tiempo real en el front-end. |
+| Felipe Ortiz (Oct 9, 2024, 11:30 AM)                                    | - Finalizada la implementación del botón de exportación a formato .ics. |                                                               |                                                             |
+
 
 
 **Cuarto Daily - (Oct 16, 2024, 9:15 AM)**
