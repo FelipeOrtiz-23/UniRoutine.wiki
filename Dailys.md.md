@@ -39,3 +39,12 @@
 
 
 
+**Quinto Daily - (Oct 23, 2024, 10:00 AM)**
+| **Desarrollador (Fecha)**           | **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
+|-------------------------------------|-------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
+| Juan Quiroz (Oct 23, 2024, 10:00 AM) | - Configurada la conexión del backend con Render y verificada la conexión inicial a la base de datos en el entorno de despliegue. | - Configurando y documentando en Postman las colecciones para realizar pruebas de API en todos los endpoints del backend. | - Ejecutar pruebas de rendimiento en los endpoints desde Postman para asegurar estabilidad en Render. |
+| Felipe Ortiz (Oct 23, 2024, 10:00 AM)                                    | - Implementadas las historias de usuario en el front-end, asegurando que todas las funcionalidades están listas y alineadas con los requisitos definidos. | - Iniciando el consumo de los endpoints en el front-end mediante los enlaces configurados en Render para obtener datos en tiempo real. | - Completar la integración del consumo de los endpoints en el front-end y realizar pruebas completas de cada flujo de usuario. |
+| Juan Quiroz (Oct 23, 2024, 10:00 AM)                                    |                                                             |                                                               |                                                             |
+
+
+
