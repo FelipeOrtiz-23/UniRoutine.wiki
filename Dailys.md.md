@@ -2,9 +2,9 @@
 
 | **Desarrollador**  | **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
 |--------------------|-------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
-| Felipe Ortiz       | - Completada la validación de la primera historia de usuario relacionada con la funcionalidad 'baked' en el backend.  | - Integrando las validaciones en el front-end para alinearlas con el backend. | - Realizar pruebas exhaustivas para asegurar el funcionamiento de front-end y backend. |
-|                    | - Generado el commit correspondiente para reflejar estos cambios en el repositorio. | - Revisando el código para asegurar que todas las funciones estén correctamente conectadas. | - Comenzar a trabajar en la siguiente historia de usuario.  |
-|                    | - Ajustes en el front-end para que la interfaz esté alineada con los requisitos de la historia de usuario. |                                                               |                                                             |
+| Felipe Ortiz (Sep 25, 2024, 7:59 PM)      | - Completar la validación de la primera historia de usuario relacionada con la funcionalidad 'baked' en el backend.  | - Integrando las validaciones en el front-end para alinearlas con el backend. | - Realizar pruebas exhaustivas para asegurar el funcionamiento de front-end y backend. |
+| Juan Quiroz (Sep 25, 2024, 7:59 PM)      | - Generar el commit correspondiente para reflejar estos cambios en el repositorio. | - Revisando el código para asegurar que todas las funciones estén correctamente conectadas. | - Comenzar a trabajar en la siguiente historia de usuario.  |
+| Felipe Ortiz (Sep 25, 2024, 7:59 PM)   | - Ajustes en el front-end para que la interfaz esté alineada con los requisitos de la historia de usuario. |                                                               |                                                             |
 
 
 
