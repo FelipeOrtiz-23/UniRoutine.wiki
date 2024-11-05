@@ -11,14 +11,15 @@
 
 **Segundo Daily - Creado por Juan Quiroz (Oct 2, 2024, 5:35 PM)**
 
-| **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
-|-------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
-| - Creada la base del proyecto usando Maven para gestión de dependencias. | - Implementando una arquitectura de capas para separación de lógica de negocio y acceso a datos. | - Continuar con la implementación de funcionalidades adicionales. |
-| - Integradas bibliotecas clave: Spring Web, Lombok, MySQL y JPA. | - Generando entidades que modelan los datos de la aplicación. | - Mejorar la funcionalidad básica de CRUD para la gestión de tareas y rutinas. |
-| - Establecida la conexión con la base de datos MySQL para interactuar con los datos. |                                                               |                                                             |"
+| **Desarrollador (Fecha)**           | **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
+|-------------------------------------|-------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
+| Juan Quiroz (Oct 2, 2024, 5:35 PM)  | - Creada la base del proyecto usando Maven para gestión de dependencias. | - Implementando una arquitectura de capas para separación de lógica de negocio y acceso a datos. | - Continuar con la implementación de funcionalidades adicionales. |
+|                                     | - Integradas bibliotecas clave: Spring Web, Lombok, MySQL y JPA. | - Generando entidades que modelan los datos de la aplicación. | - Mejorar la funcionalidad básica de CRUD para la gestión de tareas y rutinas. |
+|                                     | - Establecida la conexión con la base de datos MySQL para interactuar con los datos. |                                                               |                                                             |
 
 
-**Tercer Daily - Creado por Felipe Ortiz (Oct 9, 2024, 11:30 AM)**
+
+**Tercer Daily -  (Oct 9, 2024, 11:30 AM)**
 
 | **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
 |-------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
