@@ -1,4 +1,4 @@
-**Primer Daily - Creado por Felipe Ortiz (Sep 25, 2024, 7:59 PM)**
+**Primer Daily - (Sep 25, 2024, 7:59 PM)**
 
 | **Desarrollador (Fecha)**  | **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
 |--------------------|-------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
@@ -9,7 +9,7 @@
 
 
 
-**Segundo Daily - Creado por Juan Quiroz (Oct 2, 2024, 5:35 PM)**
+**Segundo Daily - (Oct 2, 2024, 5:35 PM)**
 
 | **Desarrollador (Fecha)**           | **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
 |-------------------------------------|-------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
@@ -19,7 +19,7 @@
 
 
 
-**Tercer Daily -  (Oct 9, 2024, 11:30 AM)**
+**Tercer Daily - (Oct 9, 2024, 11:30 AM)**
 
 | **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
 |-------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
@@ -28,7 +28,7 @@
 | - Finalizada la implementación del botón de exportación a formato .ics. |                                                               |                                                             |"
 
 
-**Cuarto Daily - Creado por Juan Pablo Quiroz (Oct 16, 2024, 9:15 AM)**
+**Cuarto Daily - (Oct 16, 2024, 9:15 AM)**
 
 | **Lo que he hecho** | **Lo que estoy haciendo** | **Lo que planeo hacer** |
 |--------------------|--------------------------|-------------------------|
