@@ -1,8 +1,8 @@
 **Primer Daily - Creado por Felipe Ortiz (Sep 25, 2024, 7:59 PM)**
 
-| **Desarrollador**  | **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
+| **Desarrollador (Fecha)**  | **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
 |--------------------|-------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
-| Felipe Ortiz <br>-(Sep 25, 2024, 7:59 PM)      | - Completar la validación de la primera historia de usuario relacionada con la funcionalidad 'baked' en el backend.  | - Integrando las validaciones en el front-end para alinearlas con el backend. | - Realizar pruebas exhaustivas para asegurar el funcionamiento de front-end y backend. |
+| Felipe Ortiz (Sep 25, 2024, 7:59 PM)      | - Completar la validación de la primera historia de usuario relacionada con la funcionalidad 'baked' en el backend.  | - Integrando las validaciones en el front-end para alinearlas con el backend. | - Realizar pruebas exhaustivas para asegurar el funcionamiento de front-end y backend. |
 | Juan Quiroz (Sep 25, 2024, 7:59 PM)      | - Generar el commit correspondiente para reflejar estos cambios en el repositorio. | - Revisando el código para asegurar que todas las funciones estén correctamente conectadas. | - Comenzar a trabajar en la siguiente historia de usuario.  |
 | Felipe Ortiz (Sep 25, 2024, 7:59 PM)   | - Ajustes en el front-end para que la interfaz esté alineada con los requisitos de la historia de usuario. |                                                               |                                                             |
 
@@ -14,8 +14,8 @@
 | **Desarrollador (Fecha)**           | **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
 |-------------------------------------|-------------------------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------|
 | Juan Quiroz (Oct 2, 2024, 5:35 PM)  | - Creada la base del proyecto usando Maven para gestión de dependencias. | - Implementando una arquitectura de capas para separación de lógica de negocio y acceso a datos. | - Continuar con la implementación de funcionalidades adicionales. |
-|                                     | - Integradas bibliotecas clave: Spring Web, Lombok, MySQL y JPA. | - Generando entidades que modelan los datos de la aplicación. | - Mejorar la funcionalidad básica de CRUD para la gestión de tareas y rutinas. |
-|                                     | - Establecida la conexión con la base de datos MySQL para interactuar con los datos. |                                                               |                                                             |
+| Felipe Ortiz (Oct 2, 2024, 5:35 PM)  | - Integradas bibliotecas clave: Spring Web, Lombok, MySQL y JPA. | - Generando entidades que modelan los datos de la aplicación. | - Mejorar la funcionalidad básica de CRUD para la gestión de tareas y rutinas. |
+|  Juan Quiroz (Oct 2, 2024, 5:35 PM)   | - Establecida la conexión con la base de datos MySQL para interactuar con los datos. |                                                               |                                                             |
 
 
 
