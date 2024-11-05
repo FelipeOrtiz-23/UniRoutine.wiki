@@ -48,18 +48,4 @@ Esta imagen ilustra la arquitectura de FocusFlow, una aplicación orientada a la
   - Conexión TCP en el puerto 5432.
   - Asegura la gestión de la base de datos para almacenar y consultar información de manera eficiente.
 
-## Diagrama de Arquitectura
 
-```plaintext
-   +----------------------+            +----------------------+
-   | ClienteFocusFlow     | <--------> | Servidor_java        |
-   | - Gestion de Tareas  | HTTP       | - GestionIngreso      |
-   | - Configuraciones    |            | - GestionTareas      |
-   +----------------------+            +----------------------+
-                                         |
-                                         | TCP
-                                         |
-                                 +----------------------+
-                                 | MotorBD-Postgres     |
-                                 | - Base de Datos      |
-                                 +----------------------+
