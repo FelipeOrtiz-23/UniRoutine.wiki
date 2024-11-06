@@ -1,7 +1,5 @@
 
-# Proyecto FocusFlow
-
-## Estructura del Proyecto
+# Estructura del Proyecto
 
 Esta imagen ilustra la arquitectura de FocusFlow, una aplicación orientada a la gestión de tareas y la mejora de la productividad. La arquitectura está distribuida entre un cliente móvil y servicios en la nube (AWS). 
 
