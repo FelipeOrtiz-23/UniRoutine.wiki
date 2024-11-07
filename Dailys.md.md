@@ -54,3 +54,10 @@
 |  Juan Quiroz (Oct 30, 2024, 15:00 AM)                                   | - Integradas las funcionalidades del front-end para las historias de usuario, ahora consumiendo los endpoints a través de enlaces configurados en Render. | - Verificando la precisión de los datos mostrados en el front-end y la funcionalidad del botón de exportación en pruebas de usuario. | - Realizar ajustes finales en el front-end para asegurar la carga rápida de gráficos y la usabilidad en la interfaz de usuario. |
 
 
+
+**Septimo Daily - (Nov 6, 2024, 11:00 AM)**
+
+| Desarrollador (Fecha)       | Lo que he hecho                                                                             | Lo que estoy haciendo                                                                               | Lo que planeo hacer                                                   |
+|-----------------------------|--------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|------------------------------------------------------------------------|
+| **Juan Quiroz** (Nov 6, 2024, 11:00 AM)  | Se realizó el *commit* de la parte del *frontend*, actualizando la documentación correspondiente en la wiki. | Revisión de los últimos cambios del *frontend* para asegurar la alineación con las funcionalidades documentadas. | Planear una revisión conjunta del *frontend* con el equipo para recibir retroalimentación. |
+| **Felipe Ortiz** (Nov 6, 2024, 11:00 AM) | Se finalizaron y dejaron listas todas las historias de usuario, incluyendo validación de los *endpoints* para la conexión del *backend*. | Validación de las historias de usuario en *Render* y revisión de los *endpoints* de conexión. | Coordinar pruebas finales con el equipo de *backend* para asegurar la integración exitosa. |
