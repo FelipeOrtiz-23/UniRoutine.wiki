@@ -1,9 +1,7 @@
-## Diagrama De Componentes
+# Diagrama De Componentes
 
 ![image](https://github.com/user-attachments/assets/b01591e2-425d-4980-bc82-916b989861a2)
 
-
-# Componentes de la Aplicación
 
 ## Componente de Vista
 
