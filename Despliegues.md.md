@@ -49,13 +49,3 @@ Esta imagen ilustra la arquitectura de FocusFlow, una aplicación orientada a la
   - Asegura la gestión de la base de datos para almacenar y consultar información de manera eficiente.
 
 
-## Diagrama De Componentes
-
-![image](https://github.com/user-attachments/assets/b01591e2-425d-4980-bc82-916b989861a2)
-
-
-
-
-
-
-![image](https://github.com/user-attachments/assets/dc2c7adc-25a7-4f24-92fa-f047a2d95a9e)
