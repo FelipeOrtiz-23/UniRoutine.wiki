@@ -1,5 +1,8 @@
 # Diagrama De Componentes
 
+Esta imagen ilustra la arquitectura de una aplicación orientada a la gestión de usuarios, eventos, tareas y seguimiento de progreso. La estructura está organizada en varios componentes que interactúan entre sí para proporcionar una experiencia integrada, permitiendo la visualización de perfiles, la administración de calendarios, la gestión de tareas y el seguimiento del progreso. La arquitectura incluye un componente de interfaz de usuario, intermediarios de datos, un repositorio central, y conectividad con APIs externas para sincronización de datos y notificaciones, lo que facilita una comunicación fluida y un almacenamiento eficiente de la información.
+
+
 ![image](https://github.com/user-attachments/assets/b01591e2-425d-4980-bc82-916b989861a2)
 
 
