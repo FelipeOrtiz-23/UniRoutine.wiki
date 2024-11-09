@@ -1,6 +1,8 @@
 
 # Estructura del Proyecto
 
+## Diagrama De Despliegues
+
 Esta imagen ilustra la arquitectura de FocusFlow, una aplicación orientada a la gestión de tareas y la mejora de la productividad. La arquitectura está distribuida entre un cliente móvil y servicios en la nube (AWS). 
 
 ![image](https://github.com/user-attachments/assets/6b2d4a5c-cd7a-47eb-8e1c-817e3c76f8ac)
@@ -47,3 +49,13 @@ Esta imagen ilustra la arquitectura de FocusFlow, una aplicación orientada a la
   - Asegura la gestión de la base de datos para almacenar y consultar información de manera eficiente.
 
 
+## Diagrama De Componentes
+
+![image](https://github.com/user-attachments/assets/b01591e2-425d-4980-bc82-916b989861a2)
+
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/dc2c7adc-25a7-4f24-92fa-f047a2d95a9e)
