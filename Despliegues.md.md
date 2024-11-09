@@ -1,7 +1,5 @@
 
-# Estructura del Proyecto
-
-## Diagrama De Despliegues
+# Diagrama De Despliegues
 
 Esta imagen ilustra la arquitectura de FocusFlow, una aplicación orientada a la gestión de tareas y la mejora de la productividad. La arquitectura está distribuida entre un cliente móvil y servicios en la nube (AWS). 
 
@@ -48,4 +46,5 @@ Esta imagen ilustra la arquitectura de FocusFlow, una aplicación orientada a la
   - Conexión TCP en el puerto 5432.
   - Asegura la gestión de la base de datos para almacenar y consultar información de manera eficiente.
 
+![image](https://github.com/user-attachments/assets/c99cae7a-b2d2-4e2a-b704-b788860f6684)
 
