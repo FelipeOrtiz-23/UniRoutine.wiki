@@ -2,8 +2,7 @@
 
 Esta imagen muestra la arquitectura de una aplicación para gestionar usuarios, eventos, tareas y progreso. Organizada en componentes interconectados, facilita la visualización de perfiles, administración de calendarios, tareas y seguimiento, integrando APIs externas para sincronización y notificaciones.
 
-![image](https://github.com/user-attachments/assets/b01591e2-425d-4980-bc82-916b989861a2)
-
+![image](https://github.com/user-attachments/assets/88eb8b53-3f80-4788-aa38-30201cb95fcf)
 
 ## Componente de Vista
 
