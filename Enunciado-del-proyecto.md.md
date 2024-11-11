@@ -6,6 +6,8 @@ FocusFlow es una aplicación móvil revolucionaria diseñada para ayudar a todas
 
 Esta aplicación está pensada para facilitar la organización diaria y potenciar la productividad. Ofrece herramientas para la gestión de tareas, la programación de recordatorios y la visualización clara de tu progreso en diferentes áreas de tu vida.
 
+![image](https://github.com/user-attachments/assets/04645cc1-080e-4efc-a3f1-c6e3bf27894d)
+
 ## Objetivos
 
 - **Optimizar la Gestión del Tiempo:** Facilitar la planificación diaria y el cumplimiento de fechas importantes.
