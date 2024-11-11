@@ -4,7 +4,7 @@ Esta imagen muestra la arquitectura de una aplicación para gestionar usuarios, 
 
 ![image](https://github.com/user-attachments/assets/88eb8b53-3f80-4788-aa38-30201cb95fcf)
 
-## Componente de Vista
+## Vista
 
 - **VistaUsuario**:
   - Muestra y gestiona el perfil del usuario.
@@ -19,19 +19,19 @@ Esta imagen muestra la arquitectura de una aplicación para gestionar usuarios, 
   - Visualiza el progreso del usuario en tareas y metas.
   - Permite mostrar estadísticas de progreso.
 
-## Componente VistaModelo
+## VistaModelo
 
 - **VistaModelo**:
   - Actúa como intermediario entre la Vista y el Modelo.
   - Transmite datos entre estos componentes y coordina la presentación de información.
 
-## Componente Repositorio
+## Repositorio
 
 - **Repositorio**:
   - Centraliza el acceso a los datos.
   - Responsable de coordinar la comunicación entre los distintos DAOs y Adaptadores de Servicio.
 
-## Componentes de Modelo
+## Modelo
 
 - **ServiceAdapterUsuario**:
   - Comunica con la API para operaciones relacionadas con el usuario.
@@ -50,7 +50,7 @@ Esta imagen muestra la arquitectura de una aplicación para gestionar usuarios, 
 - **ProgresoDAO**:
   - Almacena y recupera datos sobre el progreso en tareas y metas.
 
-## Componente API
+## API
 
 - **API-Gestor**:
   - Permite la integración con servicios externos como Google Calendar o Outlook.
