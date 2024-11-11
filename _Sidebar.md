@@ -28,5 +28,6 @@
 1. [Dailys](Dailys.md)
 2. [Diagrama De Despliegues](Despliegues.md)
 3. [Diagrama De Componentes](Componentes.md)
+4. [Diagrama De Clase](Clases.md)
 
 ----
