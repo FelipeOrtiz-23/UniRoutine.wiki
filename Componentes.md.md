@@ -25,6 +25,9 @@ Esta imagen muestra la arquitectura de una aplicación para gestionar usuarios, 
   - Actúa como intermediario entre la Vista y el Modelo.
   - Transmite datos entre estos componentes y coordina la presentación de información.
 
+![image](https://github.com/user-attachments/assets/8bec3686-1a29-48a3-ab37-9eb8402db45e)
+
+
 ## Repositorio
 
 - **Repositorio**:
