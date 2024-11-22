@@ -78,3 +78,4 @@ La capa de servicios contiene la lógica de negocio:
 3. **Repositorios -> Entidades**: Los repositorios manejan las entidades que representan tablas en la base de datos.
 
 
+![image](https://github.com/user-attachments/assets/5484fadf-f74a-46a6-855e-d2c09fffaea5)
