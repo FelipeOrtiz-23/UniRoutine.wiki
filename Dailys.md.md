@@ -6,8 +6,7 @@
 | Juan Quiroz (Sep 25, 2024, 7:59 PM)      | - Generar el commit correspondiente para reflejar estos cambios en el repositorio. | - Revisando el código para asegurar que todas las funciones estén correctamente conectadas. | - Comenzar a trabajar en la siguiente historia de usuario.  |
 | Felipe Ortiz (Sep 25, 2024, 7:59 PM)   | - Ajustes en el front-end para que la interfaz esté alineada con los requisitos de la historia de usuario. |                                                               |                                                             |
 
-
-
+---
 
 **Segundo Daily - (Oct 2, 2024, 5:35 PM)**
 
@@ -17,7 +16,7 @@
 | Felipe Ortiz (Oct 2, 2024, 5:35 PM)  | - Integradas bibliotecas clave: Spring Web, Lombok, MySQL y JPA. | - Generando entidades que modelan los datos de la aplicación. | - Mejorar la funcionalidad básica de CRUD para la gestión de tareas y rutinas. |
 |  Juan Quiroz (Oct 2, 2024, 5:35 PM)   | - Establecida la conexión con la base de datos MySQL para interactuar con los datos. |                                                               |                                                             |
 
-
+---
 
 **Tercer Daily - (Oct 9, 2024, 11:30 AM)**
 
@@ -27,7 +26,7 @@
 | Juan Quiroz (Oct 9, 2024, 11:30 AM)                                   | - Integradas las gráficas para mostrar visualmente las prioridades de las tareas y eventos en el tablero de usuario. | - Realizando pruebas funcionales para asegurar que los recordatorios, gráficas y exportación funcionen correctamente. | - Iniciar la implementación de la funcionalidad de actualización automática de las tareas en tiempo real en el front-end. |
 | Felipe Ortiz (Oct 9, 2024, 11:30 AM)                                    | - Finalizada la implementación del botón de exportación a formato .ics. |                                                               |                                                             |
 
-
+---
 
 **Cuarto Daily - (Oct 16, 2024, 9:15 AM)**
 
@@ -37,7 +36,7 @@
 | Felipe Ortiz (Oct 16, 2024, 9:15 AM)                                    | - Implementada la arquitectura de capas, integrando correctamente los servicios y repositorios. | - Realizando pruebas de integración para validar la funcionalidad completa del sistema backend con la base de datos. | - Verificar la correcta integración del backend con la base de datos en Render y realizar pruebas finales. |
 | Juan Quiroz (Oct 16, 2024, 9:15 AM)                                    | - Configurada la base de datos local para pruebas funcionales. |                                                               |                                                             |
 
-
+---
 
 **Quinto Daily - (Oct 23, 2024, 10:00 AM)**
 | **Desarrollador (Fecha)**           | **Lo que he hecho**                                          | **Lo que estoy haciendo**                                      | **Lo que planeo hacer**                                      |
@@ -45,6 +44,7 @@
 | Juan Quiroz (Oct 23, 2024, 10:00 AM) | - Configurada la conexión del backend con Render y verificada la conexión inicial a la base de datos en el entorno de despliegue. | - Configurando y documentando en Postman las colecciones para realizar pruebas de API en todos los endpoints del backend. | - Ejecutar pruebas de rendimiento en los endpoints desde Postman para asegurar estabilidad en Render. |
 | Felipe Ortiz (Oct 23, 2024, 10:00 AM)                                    | - Implementadas las historias de usuario en el front-end, asegurando que todas las funcionalidades están listas y alineadas con los requisitos definidos. | - Iniciando el consumo de los endpoints en el front-end mediante los enlaces configurados en Render para obtener datos en tiempo real. | - Completar la integración del consumo de los endpoints en el front-end y realizar pruebas completas de cada flujo de usuario. |
 
+---
 
 **Sexto Daily - (Oct 30, 2024, 15:00 AM)**
 
@@ -53,7 +53,7 @@
 | Felipe Ortiz (Oct 30, 2024, 15:00 AM) | - Ajustada la conexión de la base de datos MySQL en el entorno local y en Render para la persistencia de datos en el backend desplegado. | - Realizando pruebas en Postman para validar cada endpoint y la respuesta del sistema en escenarios de alta carga. | - Completar pruebas de integración final entre el backend y front-end en Render, asegurando la comunicación fluida entre ambos. |
 |  Juan Quiroz (Oct 30, 2024, 15:00 AM)                                   | - Integradas las funcionalidades del front-end para las historias de usuario, ahora consumiendo los endpoints a través de enlaces configurados en Render. | - Verificando la precisión de los datos mostrados en el front-end y la funcionalidad del botón de exportación en pruebas de usuario. | - Realizar ajustes finales en el front-end para asegurar la carga rápida de gráficos y la usabilidad en la interfaz de usuario. |
 
-
+---
 
 **Septimo Daily - (Nov 6, 2024, 11:00 AM)**
 
@@ -62,7 +62,7 @@
 | **Juan Quiroz** (Nov 6, 2024, 11:00 AM)  | Se realizó el *commit* de la parte del *frontend*, actualizando la documentación correspondiente en la wiki. | Revisión de los últimos cambios del *frontend* para asegurar la alineación con las funcionalidades documentadas. | Planear una revisión conjunta del *frontend* con el equipo para recibir retroalimentación. |
 | **Felipe Ortiz** (Nov 6, 2024, 11:00 AM) | Se finalizaron y dejaron listas todas las historias de usuario, incluyendo validación de los *endpoints* para la conexión del *backend*. | Validación de las historias de usuario en *Render* y revisión de los *endpoints* de conexión. | Coordinar pruebas finales con el equipo de *backend* para asegurar la integración exitosa. |
 
-
+---
 
 **Octavo Daily - (Nov 13, 2024, 16:00 AM)**
 
